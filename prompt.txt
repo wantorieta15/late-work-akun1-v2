@@ -1,0 +1,11 @@
+Build a Make Fun entry for "One Line Only: The Late-for-Work Excuse Contest" (Akun 1, @walta-exchange).
+
+Task: write the single funniest line as an excuse for being late to work. The judge weighs whether the line really is an excuse for being late, how hard its twist lands, whether it sounds like something a person would actually say at the office door, how tightly it is written, and how far it strays from the usual traffic, alarm clock and flat tyre material. Gate: entry.txt must be 1-120 UTF-8 characters, one line.
+
+Formula from past winners: 2-3 short staccato sentences, a concrete named object, escalation, punch in the last clause, no em-dash. Avoid traffic, alarm, flat tyre entirely.
+
+Write main.py (Python standard library only). It must write this exact line to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), writing directly to that path and chmod 0o644 (no temp file + rename):
+
+My smart fridge locked the front door until I admitted the milk expired in March. I negotiated. It won.
+
+103 characters. Also write a short README.md documenting the entry and an MIT LICENSE.
